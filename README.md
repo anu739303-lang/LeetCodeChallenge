@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/anu739303-lang/LeetCodeChallenge/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/anu739303-lang/LeetCodeChallenge/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/anu739303-lang/LeetCodeChallenge/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/anu739303-lang/LeetCodeChallenge/tree/master/0189-rotate-array) |
